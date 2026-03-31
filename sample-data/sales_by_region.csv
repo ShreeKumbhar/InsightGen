@@ -1,0 +1,13 @@
+region,month,sales,profit,channel
+North,Jan,12000,3200,Online
+South,Jan,9800,2400,Retail
+East,Jan,11000,2800,Online
+West,Jan,15000,4100,Retail
+North,Feb,13000,3500,Retail
+South,Feb,10200,2500,Online
+East,Feb,11500,,Retail
+West,Feb,15800,4300,Online
+North,Mar,14000,3700,Online
+South,Mar,10800,2600,Retail
+East,Mar,11900,2950,Online
+West,Mar,16200,4450,Retail
